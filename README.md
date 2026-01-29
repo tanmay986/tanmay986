@@ -27,8 +27,6 @@
 🔹 **Diet Recommendation System** – ML + Flask  
 🔹 **Omnifood** – UI/UX focused food delivery website  
 
-👉 Check my repositories below ⬇️
-
 ---
 
 ## 📫 Connect With Me
