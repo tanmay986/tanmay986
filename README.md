@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi 👋 I'm Anuj
 
-<!--
-**tanmay986/tanmay986** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Engineering Student  
+📱 Flutter Developer | 🌐 Web Developer | 🧠 Learning AI  
+🚀 Passionate about building real-world applications
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧑‍💻 About Me
+- Completed **2 internships** (HTML/CSS, Flutter)
+- Built **full-stack projects** using Flutter, React & backend APIs
+- Strong foundation in **DSA, OOP, DBMS**
+- Currently improving app quality & adding advanced features like chatbots
+
+---
+
+## 🛠 Tech Stack
+**Frontend:** HTML, CSS, JavaScript, React, Flutter  
+**Backend:** Node.js / Flask (based on your project)  
+**Database:** MySQL / MongoDB  
+**Tools:** Git, GitHub, Figma  
+
+---
+
+## 📌 Featured Projects
+🔹 **ShopEase** – Full-stack shoe shopping app  
+🔹 **Diet Recommendation System** – ML + Flask  
+🔹 **Omnifood** – UI/UX focused food delivery website  
+
+👉 Check my repositories below ⬇️
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: linkedin.com/in/anuj-mishra-804163262/
+- Email: anujfrom2002@gmail.com
